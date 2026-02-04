@@ -1,0 +1,68 @@
+$ice-blue: #3a9ff1;
+$deep-navy: #000926;
+$sapphire: #0f52ba;
+
+.aboutUs {
+  padding: 5rem 1rem;
+  background: linear-gradient(135deg, #d6e6f3, #fff);
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.header {
+  max-width: 620px;
+  margin-bottom: 3rem;
+
+  .badge {
+    color: $sapphire;
+    font-weight: 600;
+    font-size: 0.85rem;
+  }
+
+  h2 {
+    font-size: 2.6rem;
+    font-weight: 700;
+
+    span {
+      color: $sapphire;
+    }
+  }
+
+  p {
+    margin-top: 1rem;
+    color: #555;
+    line-height: 1.7;
+  }
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.feature {
+  padding: 1.8rem;
+  border-radius: 14px;
+  color: #fff;
+  transition: transform 0.3s ease;
+
+  &:hover {
+    transform: translateY(-6px);
+  }
+}
+
+.first {
+  background:  $ice-blue;
+}
+
+.middle {
+  background: $sapphire;
+}
+
+.third {
+  background: $deep-navy ;
+}
